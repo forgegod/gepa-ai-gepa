@@ -22,7 +22,7 @@ dependencies = []
 [project.optional-dependencies]
 full = [
     # Common dependencies (all Python versions)
-    "litellm>=1.83.0",
+    "litellm>=1.81.0",
     "tqdm>=4.66.1",
     "cloudpickle>=3.0.0",
     # Python < 3.14
