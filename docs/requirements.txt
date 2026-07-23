@@ -19,7 +19,7 @@ mkdocs-redirects>=1.2.0
 
 # Social preview screenshots (CI only)
 playwright>=1.40.0
-pillow>=10.0.0
+pillow>=12.3.0
 
 # GEPA package (for API doc generation)
 # In CI, this is installed from the repo root
